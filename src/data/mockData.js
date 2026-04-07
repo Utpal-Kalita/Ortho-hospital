@@ -24,7 +24,7 @@ export const hospitalData = {
         },
         {
             id: "spine",
-            icon: "spine",
+            icon: "personal_injury",
             title: "Spine Surgery",
             description: "Expert spinal care from disc herniation to complex deformity correction.",
             link: "/services#spine"

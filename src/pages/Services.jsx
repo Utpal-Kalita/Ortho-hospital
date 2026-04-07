@@ -8,7 +8,7 @@ const servicesList = [
         description: "Advanced minimally-invasive knee, hip and shoulder replacement for lasting pain relief and improved mobility."
     },
     {
-        icon: "spine",
+        icon: "personal_injury",
         title: "Spine Surgery",
         description: "Expert spinal care from disc herniation and sciatica to complex deformity correction and spinal fusion."
     },
