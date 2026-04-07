@@ -11,12 +11,12 @@ export default function Footer() {
                     <div>
                         <div className="flex items-center gap-3 mb-5 sm:mb-6">
                             <div className="bg-white p-2 rounded-lg text-primary">
-                                <span className="material-symbols-outlined text-2xl">visibility</span>
+                                <span className="material-symbols-outlined text-2xl">accessibility_new</span>
                             </div>
-                            <h2 className="text-xl font-bold !text-white">Nalbari Eye Hospital</h2>
+                            <h2 className="text-xl font-bold !text-white">Orthocare Hospital Tezpur</h2>
                         </div>
                         <p className="text-slate-300 text-sm leading-relaxed mb-5 sm:mb-6 max-w-sm">
-                            Leading the way in advanced ophthalmology services across Assam. Dedicated to bringing light and clarity back into your life through specialized medical care.
+                            Leading the way in advanced orthopedic care across Assam. Dedicated to restoring mobility and improving lives through specialized surgical and rehabilitation care.
                         </p>
                         <div className="flex gap-4">
                             <a className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition-colors" href="#"><span className="material-symbols-outlined">social_leaderboard</span></a>
@@ -69,14 +69,14 @@ export default function Footer() {
                 {/* Google Maps Integration */}
                 <div className="mb-10 sm:mb-12 relative rounded-xl overflow-hidden shadow-lg border border-white/10 bg-slate-900/50 group">
                     <iframe 
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14289.250331085641!2d91.41672035529108!3d26.445651330855146!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x375bcc9fd2fbcda9%3A0xba0b20d80ca7869e!2sNalbari%20Eye%20Hospital%20%2F%20Best%20Eye%20Hospital%20in%20lower%20ASSAM!5e0!3m2!1sen!2sin!4v1775210399656!5m2!1sen!2sin" 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14276.123456789!2d92.7926!3d26.6338!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x375c5e0000000001%3A0x0!2sTezpur%2C%20Assam!5e0!3m2!1sen!2sin!4v1775210399656!5m2!1sen!2sin" 
                         width="100%" 
                         height="300" 
                         style={{ border: 0, filter: "invert(90%) hue-rotate(180deg) brightness(80%) contrast(80%)" }} 
                         allowFullScreen="" 
                         loading="lazy" 
                         referrerPolicy="no-referrer-when-downgrade"
-                        title="Nalbari Eye Hospital Location Map"
+                        title="Orthocare Hospital Tezpur Location Map"
                         className="w-full transition-opacity duration-300 group-hover:opacity-80"
                     ></iframe>
                     
@@ -95,7 +95,7 @@ export default function Footer() {
                 </div>
 
                 <div className="border-t border-white/10 pt-10 text-center text-slate-400 text-xs">
-                    <p>© {new Date().getFullYear()} Nalbari Eye Hospital. All rights reserved. Designed for Excellence.</p>
+                    <p>© {new Date().getFullYear()} Orthocare Hospital Tezpur. All rights reserved. Designed for Excellence.</p>
                 </div>
             </div>
         </footer>

@@ -4,27 +4,27 @@ import { Link } from 'react-router-dom';
 const team = [
     {
         name: "Dr. Animesh Baruah",
-        role: "Senior Consultant, Cataract & Refractive Surgeon",
-        credentials: "MBBS, MS (Ophthalmology) • 15+ years experience",
+        role: "Senior Consultant, Joint Replacement & Arthroscopy",
+        credentials: "MBBS, MS (Orthopedics) • 15+ years experience",
         image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDbRhT0WYo_M_H04PHbgc9rXKcnkcFHzRqL3dXtyoRz8lVXDtpndK8Bi9kbfO1SCl8m95PnpPdxzGNTsNpxigT3Y5CpGOK-rIIUm4dcokwN4npXski29BpDN5iNrB9INe7zHNM8T2U9wXSqM5UjXk0c58B9UZ4Bf30vycWCN-vWk7aH6sb5bA912UEArh5Jkt2PFMvU71VnhNmmoOS1oYRESzwZ-NHrNLZWfT4HkLxQIfBvY2FzVFxJl-zAOH4yZ0wSrwJZ1SmplxE",
         tag: "Senior"
     },
     {
         name: "Dr. Sunita Kalita",
-        role: "Consultant Ophthalmologist, Retina Specialist",
-        credentials: "MBBS, DNB • 10+ years experience",
+        role: "Consultant Orthopedic Surgeon, Spine Specialist",
+        credentials: "MBBS, DNB (Ortho) • 10+ years experience",
         image: "https://lh3.googleusercontent.com/aida-public/AB6AXuC2r08vap-xQtDVHURPniHc_HwrRF9wf-mYJK5SCgRrQXve6yipSW6EYlaNHdijHCziybIPL54y7FlhxUiQc6syxqfoTQU6xSXI2pTnbVXHn0dbSvK06c6ZO-ImFxPEWXEov58j5zcDZrua2fb0tA-lOSlRuAcxLdtEvebY9-VTvmOGnTI5emnZXyLJ4FMpcsW_1i7M_Fp2qUsSOf8PCcLUrWYZSVmLkXTgpGPkJWmA-kzcobp-xHy4XcB7AVigh4Pvr6oI0Wp7r2Y"
     },
     {
         name: "Dr. Rajesh Sarma",
-        role: "Pediatric Ophthalmologist",
-        credentials: "MBBS, MD • 12+ years experience",
+        role: "Sports Medicine & Arthroscopy Specialist",
+        credentials: "MBBS, MD (Ortho) • 12+ years experience",
         image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBozkx9jUzlrx0JVJUvKJHRmI_NfBGqEs4fqcTkAjn0WFuYAEP9i3AlJvfhF4uXwK51wYLUKa9VdZ28--NxBRpFPLIqQhIRPnL2siszHrYTlnWmxA6r6PE2SNLsZUkymwX04NWrcfZznaYisx5pRrUs2JnQzO1kfTg_YlDU26WqRzoNDAu-DKIJR5seckK64aPSznQ0INSQuH_VTRj4OhZSc0972yhaXVeyYYyasD6cyhYsfTN9_PBDxdJLPTpT9WqZ9MD6YCpJX-g"
     },
     {
         name: "Dr. Pallavi Das",
-        role: "Glaucoma Specialist",
-        credentials: "MBBS, MS • 8+ years experience",
+        role: "Pediatric Orthopedics Specialist",
+        credentials: "MBBS, MS (Ortho) • 8+ years experience",
         image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBWp-SY-3sxUqQxIvQTi-XYhcK2831-RGckVAauCs1hsRCvbwmJ2yQnySJJuIjKbT5uo5tEQXi5qqSgS_TM4yJWK93U3wl7ld5zu2CWwue5ftaL9IPJizWHHAGKbBSsUDHOHPnfuximOtPcxeequ0woCyOxuBMiaSjxS3qBO6QOQFwxWNf8vVMv2aJ3yDCEiwmvfjxT6IBj5ds1IW8INYkme-nYUW22oWiqDdFomwcyn1O6UTE271g5L7wze2PEfUn0j9I9Od5rTsI"
     }
 ];
@@ -38,9 +38,9 @@ export default function Doctors() {
                     <span className="material-symbols-outlined text-sm">groups</span>
                     <span className="text-xs font-bold uppercase tracking-wider">Our Medical Team</span>
                 </div>
-                <h1 className="text-slate-900 text-3xl sm:text-4xl md:text-5xl font-black leading-tight tracking-tight">Meet Our Expert Ophthalmologists</h1>
+                <h1 className="text-slate-900 text-3xl sm:text-4xl md:text-5xl font-black leading-tight tracking-tight">Meet Our Expert Orthopedic Surgeons</h1>
                 <p className="text-slate-600 text-base sm:text-lg max-w-2xl leading-relaxed">
-                    Our world-class team of specialists is dedicated to providing the highest quality eye care with precision, advanced technology, and compassionate support.
+                    Our world-class team of specialists is dedicated to providing the highest quality orthopedic care with precision, advanced technology, and compassionate support.
                 </p>
             </div>
 
@@ -82,7 +82,7 @@ export default function Doctors() {
                     <div className="w-full lg:w-1/2 flex flex-col gap-6">
                         <h2 className="text-slate-900 text-2xl sm:text-3xl font-bold leading-tight">Patient-First Clinical Approach</h2>
                         <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
-                            At Nalbari Eye Hospital, we prioritize your vision above all else. Our approach combines cutting-edge technology with empathetic care to ensure the best possible outcomes for every patient.
+                            At Orthocare Hospital Tezpur, we prioritize your mobility and well-being above all else. Our approach combines cutting-edge technology with empathetic care to ensure the best possible outcomes for every patient.
                         </p>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                             <div className="flex gap-4">
@@ -96,7 +96,7 @@ export default function Doctors() {
                                 <span className="material-symbols-outlined text-primary bg-primary/10 p-2 rounded-lg">biotech</span>
                                 <div>
                                     <h4 className="font-bold text-slate-900">Innovation</h4>
-                                    <p className="text-sm text-slate-500 mt-1">Continuous adoption of ophthalmic advancements.</p>
+                                    <p className="text-sm text-slate-500 mt-1">Continuous adoption of orthopedic advancements.</p>
                                 </div>
                             </div>
                         </div>
@@ -115,8 +115,8 @@ export default function Doctors() {
                     <div className="w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary via-transparent to-transparent"></div>
                 </div>
                 <div className="relative z-10 flex flex-col items-center gap-6 max-w-2xl mx-auto">
-                    <h2 className="text-white text-2xl sm:text-3xl md:text-4xl font-bold">Ready to see the world more clearly?</h2>
-                    <p className="text-slate-300 text-base sm:text-lg">Schedule your comprehensive eye examination with our specialists today. Same-day appointments available for emergencies.</p>
+                    <h2 className="text-white text-2xl sm:text-3xl md:text-4xl font-bold">Ready to move freely again?</h2>
+                    <p className="text-slate-300 text-base sm:text-lg">Schedule your comprehensive orthopedic consultation with our specialists today. Same-day appointments available for emergencies.</p>
                     <div className="flex flex-col sm:flex-row w-full sm:w-auto justify-center gap-4 pt-4">
                         <Link to="/contact">
                             <button className="flex w-full sm:min-w-[200px] cursor-pointer items-center justify-center rounded-lg h-14 px-8 bg-accent text-white text-lg font-bold hover:scale-105 transition-transform shadow-lg shadow-accent/20">
