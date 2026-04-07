@@ -1,8 +1,8 @@
 export const hospitalData = {
     contactInfo: {
-        address: "Hajo Road, Nalbari Town,\nNalbari, Assam - 781335",
-        phones: ["+91 98765 43210", "+91 3624 220123"],
-        email: "info@nalbarieye.com"
+        address: "Kanaklata Road, Tezpur Town,\nTezpur, Assam - 784001",
+        phones: ["+91 98765 43210", "+91 3712 220123"],
+        email: "info@orthocarehosp.com"
     },
     workingHours: [
         { day: "Mon - Sat", hours: "09:00 AM - 08:00 PM" },
@@ -16,61 +16,61 @@ export const hospitalData = {
     ],
     services: [
         {
-            id: "cataract",
-            icon: "eye_tracking",
-            title: "Cataract Surgery",
-            description: "Advanced micro-incision lens replacement for crystal clear vision recovery.",
-            link: "/services#cataract"
+            id: "joint-replacement",
+            icon: "accessibility_new",
+            title: "Joint Replacement",
+            description: "Advanced minimally-invasive knee, hip and shoulder replacement for lasting pain relief.",
+            link: "/services#joint-replacement"
         },
         {
-            id: "lasik",
-            icon: "flare",
-            title: "LASIK Surgery",
-            description: "Freedom from glasses with our state-of-the-art blade-free laser technology.",
-            link: "/services#lasik"
+            id: "spine",
+            icon: "personal_injury",
+            title: "Spine Surgery",
+            description: "Expert spinal care from disc herniation to complex deformity correction.",
+            link: "/services#spine"
         },
         {
-            id: "glaucoma",
-            icon: "pulse_alert",
-            title: "Glaucoma Care",
-            description: "Early detection and management of intraocular pressure to prevent vision loss.",
-            link: "/services#glaucoma"
+            id: "sports-medicine",
+            icon: "sports_gymnastics",
+            title: "Sports Medicine",
+            description: "Specialized arthroscopic and sports injury treatment to get you back in the game.",
+            link: "/services#sports-medicine"
         },
         {
-            id: "pediatric",
-            icon: "child_care",
-            title: "Pediatric Care",
-            description: "Specialized eye care tailored for the sensitive needs of children and infants.",
-            link: "/services#pediatric"
+            id: "trauma",
+            icon: "emergency",
+            title: "Trauma & Fracture Care",
+            description: "24/7 emergency orthopedic care with state-of-the-art fixation techniques.",
+            link: "/services#trauma"
         }
     ],
     doctors: [
         {
             id: "arpan-sarma",
             name: "Dr. Arpan Sarma",
-            role: "Senior Consultant, Cataract & LASIK",
-            credentials: "MBBS, MS (Ophth), Fellow Sankara Nethralaya",
+            role: "Senior Consultant, Joint Replacement & Arthroscopy",
+            credentials: "MBBS, MS (Ortho), Fellow AIIMS",
             image: "https://lh3.googleusercontent.com/aida-public/AB6AXuArbLBIPXluj58OidJ66WXREOcF6ljNYcIC9iE2qppv8AFUTirCmDnu5SqZ1lQPqezjGZFc4Q7EB_VXwq9ITJjMH6pDamZbgYlK5GbLL22Xt5IKP5aLghP3Wvl97LDqoLJbVCtskw4UeLTYJ2fLIRRaV5WqEQS7kzInOIaN8hms74ckh-DMzwvotrt5C9lLKk5aJq-Oin-xJwn3EATA87QhxE2OMFsWt8ab5F6Qv7HNGJ7gCEwhYw4uJ3682o1vZLiN8WjLT2GjxZM"
         },
         {
             id: "neha-baruah",
             name: "Dr. Neha Baruah",
-            role: "Retina Specialist",
-            credentials: "MBBS, MD (AIIMS), DNB",
+            role: "Spine Specialist",
+            credentials: "MBBS, MD (AIIMS), DNB (Ortho)",
             image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAJehcpk1se_cSFj9_upuZWpPA7hjjnM6UQHqtpIinTJ4iTqdMVW9VF_-q8DQ4_m2I3suijZV_QazG6EX06VIKHMqqHshkurKA3MpLcD09KIBUD8TTG8LEglFcH91v3mraFf477fnUyyIxP9L6UBhftWnQiSXSRi_IZwYEzXJEA1RioODarZmwdPbYc_8gARF08q15tDL6CsYzZoyN6zauvi8-9bs8pT1PyjesOm9xRU9yPqMsV8iWnPcmNnRw3BG16aas8zYxe7J8"
         },
         {
             id: "rajdeep-kalita",
             name: "Dr. Rajdeep Kalita",
-            role: "Pediatric Ophthalmologist",
-            credentials: "MBBS, MS, Fellowship in Pediatric Ophth",
+            role: "Sports Medicine & Arthroscopy Specialist",
+            credentials: "MBBS, MS (Ortho), Fellowship in Sports Medicine",
             image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBGd1kO16cMwG4EjE86_RQLARu13bJ5fBomOL9PubjxuUM7KKdXPSLdrqt08sJbDNBrRTU6aRdkYh07Mo6kGCUBLN8tUsRaRXp6TNdg65wY3stmsLPI0fC4Ac0gq8Mun5bjZh4lBWkLqR8hoUxZSwguDaXwKfiF5ulEFClYQgnpB2uSqpjH5IveRApsNNtF6wImYBSHlzAp5LODNlqrLBWhR9AL7GK91csSuQ4-pWiNejQbta1QNBHuhGa9aSUm7CmLm1fYqmsikLk"
         }
     ],
     testimonials: [
         {
             id: 1,
-            text: "\"The LASIK procedure was life-changing. I've worn glasses for 15 years and now I can see clearly without them. The staff at Nalbari Eye Hospital were incredibly supportive.\"",
+            text: "\"The knee replacement surgery was life-changing. I had been suffering from severe pain for years and now I can walk freely. The staff at Orthocare Hospital Tezpur were incredibly supportive.\"",
             author: "Manoj Das",
             role: "Business Owner",
             rating: 5,
@@ -78,7 +78,7 @@ export const hospitalData = {
         },
         {
             id: 2,
-            text: "\"My mother underwent cataract surgery here. We were worried about the complexity, but Dr. Sarma made us feel at ease. Her vision is perfect now. Highly recommended!\"",
+            text: "\"My father underwent hip replacement surgery here. We were worried about his age, but Dr. Sarma made us feel at ease. He is fully mobile now. Highly recommended!\"",
             author: "Priyanka Sharma",
             role: "Teacher",
             rating: 5,
@@ -86,7 +86,7 @@ export const hospitalData = {
         },
         {
             id: 3,
-            text: "\"Best eye care facility in the Nalbari region. The hygiene standards and the advanced diagnostic tools they have are comparable to big city hospitals.\"",
+            text: "\"Best orthopedic facility in the Tezpur region. The hygiene standards and the advanced surgical tools they have are comparable to big city hospitals.\"",
             author: "Rupjyoti Nath",
             role: "Government Employee",
             rating: 4.5,

@@ -10,8 +10,8 @@ export default function About() {
                 </div>
                 <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 w-full">
                     <div className="max-w-2xl">
-                        <h1 className="text-3xl sm:text-5xl md:text-7xl font-extrabold text-white mb-4 sm:mb-6 leading-tight">Decades of Visionary Care.</h1>
-                        <p className="text-base sm:text-xl text-white/90 leading-relaxed max-w-xl">Dedicated to restoring sight and enhancing lives across the Nalbari district and beyond through clinical excellence and compassion.</p>
+                        <h1 className="text-3xl sm:text-5xl md:text-7xl font-extrabold text-white mb-4 sm:mb-6 leading-tight">Decades of Orthopedic Excellence.</h1>
+                        <p className="text-base sm:text-xl text-white/90 leading-relaxed max-w-xl">Dedicated to restoring mobility and enhancing lives across the Tezpur district and beyond through clinical excellence and compassion.</p>
                     </div>
                 </div>
             </section>
@@ -21,9 +21,9 @@ export default function About() {
                     <div className="space-y-6 md:space-y-8">
                         <div>
                             <span className="text-primary font-bold tracking-widest uppercase text-sm">Our Story</span>
-                            <h2 className="text-3xl sm:text-4xl font-bold mt-2 mb-4 md:mb-6 text-slate-900">Serving the Heart of Nalbari Since 1995</h2>
+                            <h2 className="text-3xl sm:text-4xl font-bold mt-2 mb-4 md:mb-6 text-slate-900">Serving the Heart of Tezpur Since 2000</h2>
                             <p className="text-base sm:text-lg text-slate-600 leading-relaxed mb-4">
-                                Established with a commitment to restoring sight, Nalbari Eye Hospital has been a pillar of eye care excellence in the Nalbari district for decades. What started as a small clinic has blossomed into a premier multi-specialty center.
+                                Established with a commitment to restoring mobility, Orthocare Hospital Tezpur has been a pillar of orthopedic excellence in the Tezpur district for decades. What started as a small clinic has blossomed into a premier multi-specialty orthopedic center.
                             </p>
                             <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
                                 Our journey is defined by the trust of thousands of patients across Assam. We have consistently evolved, integrating the latest global practices with a deep-rooted understanding of local community needs.
@@ -41,7 +41,7 @@ export default function About() {
                         </div>
                     </div>
                     <div className="rounded-2xl overflow-hidden shadow-2xl">
-                        <img className="w-full h-auto" alt="Professional ophthalmologist examining a patient" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbCbSXrGNie_ZosZgVY8BnaxyASQBU4UkkerOKBv1jnNcCw53ODOPVDsnhHnGnsTSvJCK9iDUQokrTr4cl94fwjHaR3peEUEd1qXCHuspryQQusHpnYmNT4j9jaRe1PfLEetEalzOKgo-ouyhH-odFruuyc1_rJtAAFSvw5HeTykQb4fxQHaITBPmGpegORNGILEDp1KwRwhZlGRzVtmKLimD_-oiizwwokCNCSt-HzShq5XDU4tTV79CkfB984YdA832XY92BvS4" loading="lazy" />
+                        <img className="w-full h-auto" alt="Professional orthopedic surgeon examining a patient" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbCbSXrGNie_ZosZgVY8BnaxyASQBU4UkkerOKBv1jnNcCw53ODOPVDsnhHnGnsTSvJCK9iDUQokrTr4cl94fwjHaR3peEUEd1qXCHuspryQQusHpnYmNT4j9jaRe1PfLEetEalzOKgo-ouyhH-odFruuyc1_rJtAAFSvw5HeTykQb4fxQHaITBPmGpegORNGILEDp1KwRwhZlGRzVtmKLimD_-oiizwwokCNCSt-HzShq5XDU4tTV79CkfB984YdA832XY92BvS4" loading="lazy" />
                     </div>
                 </div>
             </section>
@@ -49,14 +49,14 @@ export default function About() {
             <section className="py-16 md:py-24 bg-primary text-white">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-16">
                     <div className="p-6 sm:p-10 bg-white/5 rounded-2xl border border-white/10">
-                        <span className="material-symbols-outlined text-4xl sm:text-5xl mb-6 text-white/80">visibility</span>
+                        <span className="material-symbols-outlined text-4xl sm:text-5xl mb-6 text-white/80">accessibility_new</span>
                         <h3 className="text-2xl sm:text-3xl font-bold mb-4">Our Mission</h3>
-                        <p className="text-base sm:text-lg text-white/80 leading-relaxed">To provide world-class, affordable, and accessible eye care services to all segments of society, utilizing cutting-edge technology and human compassion.</p>
+                        <p className="text-base sm:text-lg text-white/80 leading-relaxed">To provide world-class, affordable, and accessible orthopedic care services to all segments of society, utilizing cutting-edge technology and human compassion.</p>
                     </div>
                     <div className="p-6 sm:p-10 bg-white/5 rounded-2xl border border-white/10">
                         <span className="material-symbols-outlined text-4xl sm:text-5xl mb-6 text-white/80">lightbulb</span>
                         <h3 className="text-2xl sm:text-3xl font-bold mb-4">Our Vision</h3>
-                        <p className="text-base sm:text-lg text-white/80 leading-relaxed">To be the most trusted eye care institution in Northeast India, setting benchmarks in clinical outcomes, patient safety, and community service.</p>
+                        <p className="text-base sm:text-lg text-white/80 leading-relaxed">To be the most trusted orthopedic institution in Northeast India, setting benchmarks in clinical outcomes, patient safety, and community service.</p>
                     </div>
                 </div>
             </section>
@@ -66,23 +66,23 @@ export default function About() {
                     <div className="text-center mb-12 md:mb-16">
                         <span className="text-primary font-bold tracking-widest uppercase text-sm">Advanced Technology</span>
                         <h2 className="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">World-Class Facilities</h2>
-                        <p className="text-slate-600 mt-4 max-w-2xl mx-auto text-base sm:text-lg">We invest in the best to ensure you see the best. Our hospital is equipped with industry-leading diagnostic and surgical suites.</p>
+                        <p className="text-slate-600 mt-4 max-w-2xl mx-auto text-base sm:text-lg">We invest in the best to ensure you receive the best. Our hospital is equipped with industry-leading diagnostic and surgical suites for orthopedic care.</p>
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
                         <div className="bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-slate-100">
-                            <img className="w-full h-44 sm:h-48 object-cover rounded-xl mb-6" alt="Zeiss" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGqPwbsdigtIFo1G-nAlhUSSsB2Tk2lceNnxldohiKwztfrOyCcKfsKBxEOZb2WMeAAotR-7_NESdfBVhDY631B3W0WbS97bEanZRYxkUQnbYqDjlX1pDYZmbfm3IcXvEb-muyPS_uFi0FfOTr3lKE8l-CCM_hk8i26Hf6ylq9ZkJYNalgljpMOsLn-YFhCJB0TeUpJLEINE673oPgVRVXY1JIFZ28poIzug0H2aRxZdIBPgD6Q4Xxs_Dw4JB9taKvZn1x6L-MhtM" loading="lazy" />
-                            <h4 className="text-lg sm:text-xl font-bold mb-3 text-slate-900">Zeiss Diagnostic Suite</h4>
-                            <p className="text-slate-600 text-sm sm:text-base">Featuring the latest Humphrey Field Analyzer and Zeiss OCT for precision imaging and glaucoma management.</p>
+                            <img className="w-full h-44 sm:h-48 object-cover rounded-xl mb-6" alt="Advanced Imaging" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGqPwbsdigtIFo1G-nAlhUSSsB2Tk2lceNnxldohiKwztfrOyCcKfsKBxEOZb2WMeAAotR-7_NESdfBVhDY631B3W0WbS97bEanZRYxkUQnbYqDjlX1pDYZmbfm3IcXvEb-muyPS_uFi0FfOTr3lKE8l-CCM_hk8i26Hf6ylq9ZkJYNalgljpMOsLn-YFhCJB0TeUpJLEINE673oPgVRVXY1JIFZ28poIzug0H2aRxZdIBPgD6Q4Xxs_Dw4JB9taKvZn1x6L-MhtM" loading="lazy" />
+                            <h4 className="text-lg sm:text-xl font-bold mb-3 text-slate-900">Advanced MRI & Imaging Suite</h4>
+                            <p className="text-slate-600 text-sm sm:text-base">Featuring the latest 3T MRI, digital X-ray, and DEXA bone density scanner for precision orthopedic diagnosis.</p>
                         </div>
                         <div className="bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-slate-100">
                             <img className="w-full h-44 sm:h-48 object-cover rounded-xl mb-6" alt="Modular OTs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5ffd2--vfSUJ_0SbQvWF6X5TkHWyaeNLlmW6XAuxUkxKEtOfTC-ayuohNAEESKfFqj4yRyhSEBqlNLBpU67F-DQQPKDv43QQ3zcA_Xax74ltViW1v_RL4Ip63K1CpucqebTbUehpK5derUWj3wgHJqewrc1TrKYWPygUMMyzRYwfdW4w3ujM9XJQfpxOjGOUWa-uZ68yoMviXe_KJgiSJeIGjoYecAvDlpkcyeh4F8XtGA0qIP7v3myEslFM_tEdii6yP2LRSwPY" loading="lazy" />
-                            <h4 className="text-lg sm:text-xl font-bold mb-3 text-slate-900">Modular OTs</h4>
-                            <p className="text-slate-600 text-sm sm:text-base">Sterile, high-efficiency operating theaters equipped with Lumera microscopes for complex microsurgeries.</p>
+                            <h4 className="text-lg sm:text-xl font-bold mb-3 text-slate-900">Modular Operation Theaters</h4>
+                            <p className="text-slate-600 text-sm sm:text-base">Sterile, high-efficiency operating theaters equipped with arthroscopy towers and navigation systems for complex orthopedic surgeries.</p>
                         </div>
                         <div className="bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-slate-100">
                             <img className="w-full h-44 sm:h-48 object-cover rounded-xl mb-6" alt="Patient Comfort" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBynMWXpG1Mxizc_mJGV9X5xhz8DJiYFgq4zqlbTRa3xtpLOTrhat3mUUrhlI2hnmndZh4soui74ygtH-pvnr2rgK5IwAb8xDrDgY5KYlmCxfQp8n_UT6pfh434fVy1tN2I0P6oWjKFjpQWCCjKgN5f-wpScYOVuRoKFUXLj0pyom4Ov5OSfZfopiARTcgzC29KJDRH7lyuQtV0QrDDKowfP1TwCMBe1pME-nGImF0DCmIYMNuMqQF7EdI4FiC2tE928INPZXjf0jc" loading="lazy" />
-                            <h4 className="text-lg sm:text-xl font-bold mb-3 text-slate-900">Patient Comfort</h4>
-                            <p className="text-slate-600 text-sm sm:text-base">Air-conditioned recovery bays and priority lounges designed for a stress-free healing environment.</p>
+                            <h4 className="text-lg sm:text-xl font-bold mb-3 text-slate-900">Rehabilitation & Patient Comfort</h4>
+                            <p className="text-slate-600 text-sm sm:text-base">Dedicated physiotherapy gym, air-conditioned recovery bays, and priority lounges designed for a stress-free healing environment.</p>
                         </div>
                     </div>
                 </div>
@@ -119,9 +119,9 @@ export default function About() {
                         </div>
                         <div className="order-1 lg:order-2 space-y-6">
                             <span className="text-primary font-bold tracking-widest uppercase text-sm">Community Outreach</span>
-                            <h2 className="text-3xl sm:text-4xl font-bold text-slate-900">Bringing Light to Rural Assam</h2>
+                            <h2 className="text-3xl sm:text-4xl font-bold text-slate-900">Bringing Care to Rural Assam</h2>
                             <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-                                Our commitment extends beyond the hospital walls. We regularly conduct free eye screening and cataract surgery camps in the most remote corners of Assam.
+                                Our commitment extends beyond the hospital walls. We regularly conduct free orthopedic screening and joint care camps in the most remote corners of Assam.
                             </p>
                             <ul className="space-y-4">
                                 <li className="flex items-center gap-3">
@@ -130,11 +130,11 @@ export default function About() {
                                 </li>
                                 <li className="flex items-center gap-3">
                                     <span className="material-symbols-outlined text-primary">check_circle</span>
-                                    <span className="font-medium text-slate-700">Free cataract surgeries for underprivileged patients</span>
+                                    <span className="font-medium text-slate-700">Free joint replacement surgeries for underprivileged patients</span>
                                 </li>
                                 <li className="flex items-center gap-3">
                                     <span className="material-symbols-outlined text-primary">check_circle</span>
-                                    <span className="font-medium text-slate-700">School screening programs for early detection</span>
+                                    <span className="font-medium text-slate-700">School and workplace screening programs for early detection</span>
                                 </li>
                             </ul>
                         </div>

@@ -19,11 +19,11 @@ export default function Header() {
 
                     <Link to="/" className="flex items-center gap-3">
                         <div className="bg-primary p-2 rounded-lg text-white shrink-0">
-                            <span className="material-symbols-outlined text-2xl sm:text-3xl">visibility</span>
+                            <span className="material-symbols-outlined text-2xl sm:text-3xl">accessibility_new</span>
                         </div>
                         <div>
-                            <h1 className="text-base sm:text-xl font-bold text-primary leading-none">Nalbari Eye Hospital</h1>
-                            <p className="hidden sm:block text-[10px] uppercase tracking-widest text-slate-500 font-semibold">Excellence in Ophthalmology</p>
+                            <h1 className="text-base sm:text-xl font-bold text-primary leading-none">Orthocare Hospital Tezpur</h1>
+                            <p className="hidden sm:block text-[10px] uppercase tracking-widest text-slate-500 font-semibold">Excellence in Orthopedics</p>
                         </div>
                     </Link>
 

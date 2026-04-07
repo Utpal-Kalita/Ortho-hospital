@@ -7,7 +7,7 @@ export default function Contact() {
             {/* Hero Header */}
             <div className="mb-12">
                 <h1 className="text-slate-900 text-3xl sm:text-4xl md:text-5xl font-black leading-tight tracking-tighter mb-4">Contact & Appointments</h1>
-                <p className="text-slate-600 text-base sm:text-lg max-w-2xl">Quality eye care is just a message away. Reach out to our specialist team in Nalbari, Assam for consultations, surgeries, or routine check-ups.</p>
+                <p className="text-slate-600 text-base sm:text-lg max-w-2xl">Quality orthopedic care is just a message away. Reach out to our specialist team in Tezpur, Assam for consultations, surgeries, or routine check-ups.</p>
             </div>
 
             {/* Two-Column Layout */}
@@ -91,11 +91,13 @@ export default function Contact() {
                             <div className="space-y-2">
                                 <label className="text-sm font-semibold text-slate-700">Department</label>
                                 <select className="w-full rounded-lg border-slate-200 focus:border-primary focus:ring focus:ring-primary/20 transition-all">
-                                    <option>General Eye Checkup</option>
-                                    <option>Cataract Surgery</option>
-                                    <option>Glaucoma Treatment</option>
-                                    <option>Pediatric Ophthalmology</option>
-                                    <option>Refractive Surgery (LASIK)</option>
+                                    <option>General Orthopedic Consultation</option>
+                                    <option>Joint Replacement Surgery</option>
+                                    <option>Spine Surgery</option>
+                                    <option>Sports Medicine & Arthroscopy</option>
+                                    <option>Trauma & Fracture Care</option>
+                                    <option>Pediatric Orthopedics</option>
+                                    <option>Physiotherapy & Rehabilitation</option>
                                 </select>
                             </div>
                         </div>

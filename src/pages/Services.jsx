@@ -3,53 +3,53 @@ import { Link } from 'react-router-dom';
 
 const servicesList = [
     {
-        icon: "eye_tracking",
-        title: "Cataract Surgery (Phaco)",
-        description: "Advanced stitchless surgery for clear vision restoration using ultrasonic technology and premium lens implants."
+        icon: "accessibility_new",
+        title: "Joint Replacement Surgery",
+        description: "Advanced minimally-invasive knee, hip and shoulder replacement for lasting pain relief and improved mobility."
     },
     {
-        icon: "flare",
-        title: "LASIK & Refractive",
-        description: "State-of-the-art laser vision correction procedures to eliminate dependence on glasses or contact lenses."
+        icon: "personal_injury",
+        title: "Spine Surgery",
+        description: "Expert spinal care from disc herniation and sciatica to complex deformity correction and spinal fusion."
     },
     {
-        icon: "monitoring",
-        title: "Glaucoma Management",
-        description: "Comprehensive screening, pressure management, and advanced medical therapy to prevent vision loss."
+        icon: "sports_gymnastics",
+        title: "Sports Medicine & Arthroscopy",
+        description: "Specialized arthroscopic procedures and sports injury rehabilitation to get you back in peak condition."
     },
     {
-        icon: "view_in_ar",
-        title: "Retina Services",
-        description: "Specialized treatment for retinal detachment, diabetic retinopathy, and other complex vitreoretinal disorders."
+        icon: "emergency",
+        title: "Trauma & Fracture Care",
+        description: "24/7 emergency orthopedic care with state-of-the-art fixation techniques for all types of fractures."
     },
     {
         icon: "child_care",
-        title: "Pediatric Ophthalmology",
-        description: "Expert eye care tailored for children and infants, specializing in squint, lazy eye, and childhood myopia."
+        title: "Pediatric Orthopedics",
+        description: "Expert orthopedic care tailored for children, specializing in congenital disorders, scoliosis, and growth-plate injuries."
     },
     {
-        icon: "eyeglasses",
-        title: "Optometry & Optical Shop",
-        description: "Precision eye testing and a wide range of designer frames, high-index lenses, and quality contact lenses."
+        icon: "physical_therapy",
+        title: "Physiotherapy & Rehabilitation",
+        description: "Comprehensive post-surgical and injury rehabilitation programs to restore full function and independence."
     }
 ];
 
 const faqs = [
     {
-        q: "What is Phaco surgery?",
-        a: "Phacoemulsification (Phaco) is a modern cataract surgery where an ultrasonic device breaks up the cloudy lens for removal through a tiny, self-healing incision. It offers faster recovery and minimal discomfort."
+        q: "What is minimally invasive joint replacement?",
+        a: "Minimally invasive joint replacement uses smaller incisions compared to traditional surgery, resulting in less tissue damage, reduced blood loss, shorter hospital stays, and faster recovery. Patients can often walk on the same day of surgery."
     },
     {
-        q: "How long does LASIK recovery take?",
-        a: "Most patients experience improved vision within 24 hours. Full stabilization typically takes a few weeks, but you can usually return to work and light activities the very next day."
+        q: "How long does recovery from spine surgery take?",
+        a: "Recovery depends on the procedure. Simple discectomies may allow return to light activity in 2–4 weeks. Complex spinal fusions may require 3–6 months for full recovery. Our physiotherapy team supports you throughout the entire process."
     },
     {
-        q: "Do you offer contact lens fitting?",
-        a: "Yes, we provide comprehensive contact lens consultations including specialty fittings for keratoconus, astigmatism, and multifocal needs at our specialized optometry department."
+        q: "Do you offer physiotherapy after surgery?",
+        a: "Yes, we provide comprehensive in-house physiotherapy and rehabilitation services. Our dedicated physiotherapists create personalized recovery plans starting from the first day after surgery."
     },
     {
-        q: "When should children have their first eye exam?",
-        a: "We recommend a baseline comprehensive eye exam at 6 months of age, then again at 3 years, and before they start school to ensure proper visual development."
+        q: "When should children be evaluated for orthopedic conditions?",
+        a: "Children should be evaluated if they have limping, pain, unusual gait, scoliosis, or any concern about bone and joint development. Early detection ensures the best outcomes with minimally invasive treatment options."
     }
 ];
 
@@ -61,9 +61,9 @@ export default function Services() {
             {/* Hero Section */}
             <section className="py-14 sm:py-16 md:py-24 bg-white">
                 <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
-                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 mb-4 sm:mb-6">Our Specialized Eye Care Services</h2>
+                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 mb-4 sm:mb-6">Our Specialized Orthopedic Services</h2>
                     <p className="mx-auto max-w-2xl text-base sm:text-lg text-slate-600">
-                        Comprehensive eye care with advanced technology and expert surgeons dedicated to preserving your vision.
+                        Comprehensive orthopedic care with advanced technology and expert surgeons dedicated to restoring your mobility and quality of life.
                     </p>
                 </div>
             </section>
@@ -129,7 +129,7 @@ export default function Services() {
                     <div className="bg-primary rounded-2xl p-6 sm:p-10 md:p-16 text-center text-white relative overflow-hidden">
                         <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)', backgroundSize: '24px 24px' }}></div>
                         <h2 className="text-2xl sm:text-3xl md:text-4xl font-black mb-4 sm:mb-6 relative z-10">Need a consultation? Book your slot today.</h2>
-                        <p className="text-secondary mb-8 sm:mb-10 text-base sm:text-lg relative z-10 opacity-90">Our specialists are ready to help you see the world more clearly.</p>
+                        <p className="text-secondary mb-8 sm:mb-10 text-base sm:text-lg relative z-10 opacity-90">Our specialists are ready to help you move freely and live pain-free.</p>
                         <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center relative z-10">
                             <Link to="/contact">
                                 <button className="w-full sm:w-auto bg-accent text-white px-8 py-4 rounded-xl font-bold text-base sm:text-lg hover:bg-amber-600 transition-colors shadow-lg">

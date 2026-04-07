@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 export default function WhatsAppWidget() {
     const [isHovered, setIsHovered] = useState(false);
     const whatsappNumber = "918822911122"; // +91 88229 11122 formatted for WhatsApp
-    const whatsappMessage = "Hi! I'd like to know more about your eye care services and book a consultation.";
+    const whatsappMessage = "Hi! I'd like to know more about your orthopedic services and book a consultation.";
     const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
     return (

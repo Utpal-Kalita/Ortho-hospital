@@ -12,16 +12,16 @@ const galleryItems = [
     {
         category: "Advanced Equipment",
         subCategory: "Technology",
-        title: "Retinal Imaging",
-        description: "State-of-the-art diagnostic imaging suite.",
+        title: "Imaging Suite",
+        description: "State-of-the-art MRI and X-ray diagnostic imaging suite.",
         image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAnMABOOPe8IMZtUnolGgwYyjjsozN8YKfDyr5iAZCpo22cnO4dEqoScQ2nl7K32YrC9bXEYtS95-lpfuNVSfOCY9ZKQ78jK-c46P8TLoiLZ6b6xQ4U4lTRKjQT4RYBweV_2Uv7r8uWH5oCl4qp5ONfBKoHKIyobQvUX6hxnzdQzsFD_7aOSx1XQ-YYFZzR52WkoP_d3HHFAyc6_DugNQ2qjpTadCOsenTJtD5MULD7BaVw5phaFP-z-Dcf9N3-kHigRPHaPl90uzc",
         aspect: "aspect-square"
     },
     {
-        category: "Community Eye Camps",
+        category: "Community Orthopedic Camps",
         subCategory: "Community",
         title: "Rural Outreach",
-        description: "Free checkups at Nalbari district camps.",
+        description: "Free checkups at Tezpur district camps.",
         image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBn0f9Ikkf7_T4p7luLfBtiNxLpUVLcm8FacUMlR35OGzbm43eNdgxzdOPk-pXiSZ-eFSR2elndAzg9U_G4AeyRr_nahVWG8Fy_F0yAwicq24_aVCtnq4N1sQyb8g2fedCCYv_TYSSeHZqdLU-vLJ5Ffnexmt2Z9otCfNq-gKc9JETrsB3KgZ9VCaxetrnkDm2mTNYDoXNbAPG0NB0gKBx9bE9-dXvJLQw8cJUZilPQEcA1pVmbQBjh6YSWgRHyeOFDN2M1JxOPrsM",
         aspect: "aspect-square"
     },
@@ -52,16 +52,16 @@ const galleryItems = [
     {
         category: "Hospital Infrastructure",
         subCategory: "Facilities",
-        title: "Optical Center",
-        description: "In-house premium eyewear gallery.",
+        title: "Physiotherapy Center",
+        description: "In-house rehabilitation and physiotherapy facility.",
         image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBNMZmjCV-G9aWmHrwLYBGXC4zRLh4pWZUYdMGpVjztVplc8B7FzqEFSD0R5VuEBBew351E-U3gdxaAhZ_uMotdxqdizupUcfRg_0CuJYLu382xA21D4AZYTemyUuHgSr3sYc3iDAYscGNmVZw6Pzj3VARfk5q6ynIN0dvNCeKUYVniNJ2n-SaLv0S6T-K7lpDCvi2yk-_wOajDXAj5qW_J60QM8ncLQKodzTXMh6ibI2uSk7BXDfWhuq-k7Co2FVyt_qW9t9ZtwfM",
         aspect: "aspect-square"
     },
     {
-        category: "Community Eye Camps",
+        category: "Community Orthopedic Camps",
         subCategory: "Impact",
-        title: "Vision for All",
-        description: "Empowering communities through clear sight.",
+        title: "Mobility for All",
+        description: "Empowering communities through better bone and joint health.",
         image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBwiKBoUl4hocPdkvqK2V7_azR4fN1xySFfrl_7_alNO8zWx-bLHX__EdbiajzM_1smVp2XWeku_w2816H1RpBFZQoWtTborKX9Nr8H_GZXTHSOm7APmlyFxkhHyFBKZYbGQJv42ce38rqMvfR1tHb8nf3Z1Zt2SAupmH4kKgGNgyzQIUVhyJ-FIk4LZzmE7CLRVH0gNGNhXlVnE8igbzqQIuKwokMa_b-t0avFsZy4jDKcEZ20HVSrnwPWw3uLm5rS8QZP9eMqCTo",
         aspect: "aspect-[3/4]"
     }
@@ -72,7 +72,7 @@ const filters = [
     "Hospital Infrastructure",
     "Advanced Equipment",
     "Patient Care",
-    "Community Eye Camps"
+    "Community Orthopedic Camps"
 ];
 
 export default function Gallery() {
@@ -92,7 +92,7 @@ export default function Gallery() {
                         Our Facilities & Community Impact
                     </h1>
                     <p className="text-slate-600 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed">
-                        A visual journey through our commitment to eye care excellence, advanced medical infrastructure, and outreach programs.
+                        A visual journey through our commitment to orthopedic excellence, advanced medical infrastructure, and outreach programs.
                     </p>
                 </div>
 
